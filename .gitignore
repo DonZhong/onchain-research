@@ -1,0 +1,16 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Foundry generated files
+/contracts/out/
+/contracts/cache/
+/contracts/broadcast/
+
+# Editor and operating system
+.DS_Store
+Thumbs.db
+
+# Temporary backup files
+*.bak
