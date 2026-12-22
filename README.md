@@ -46,8 +46,9 @@ npm run dev
 - [x] 初始化智能合约工程
 - [x] 搭建全局布局与导航
 - [x] 实现模拟数据仪表盘
-- [ ] 完善项目设计文档
-- [ ] 接入只读区块链 RPC
+- [x] 完善项目设计文档
+- [x] 实现 Base RPC 基础接口
+- [ ] 完成 Base RPC 联调验收
 - [ ] 实现钱包地址与余额查询
 - [ ] 实现交易记录查询
 - [ ] 实现 Token 分析
@@ -57,3 +58,9 @@ npm run dev
 ## 当前状态
 
 项目处于本地开发阶段，仪表盘使用模拟数据。
+
+## 项目文档
+
+- [产品需求文档](docs/PRD.md)
+- [系统架构文档](docs/architecture.md)
+- [Base RPC 功能文档](docs/features/base-rpc.md)
