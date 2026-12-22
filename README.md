@@ -57,3 +57,9 @@ npm run dev
 ## 当前状态
 
 项目处于本地开发阶段，仪表盘使用模拟数据。
+
+## 项目文档
+
+- [产品需求文档](docs/PRD.md)
+- [系统架构文档](docs/architecture.md)
+- [Base RPC 功能文档](docs/features/base-rpc.md)
