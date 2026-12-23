@@ -1,7 +1,7 @@
 import "server-only";
 
 export async function requestRpcQuantity(
-  method: "eth_chainId" | "eth_blockNumber",
+  method: "eth_chainId" | "eth_blockNumber" | "eth_getBalance",
   params: string[] = [],
 ): Promise<bigint> {
   const rpcUrl =
