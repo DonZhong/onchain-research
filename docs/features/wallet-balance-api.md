@@ -37,8 +37,8 @@ GET /api/wallets?address={walletAddress}
 
 ## 验收标准
 
-- [ ] 合法地址返回真实余额
-- [ ] 非法地址返回 HTTP 400
+- [x] 合法地址返回真实余额
+- [x] 非法地址返回 HTTP 400
 - [ ] 金额转换保持精度
 - [ ] RPC 异常返回 HTTP 502
-- [ ] ESLint、TypeScript 和构建通过
+- [x] ESLint、TypeScript 和构建通过
