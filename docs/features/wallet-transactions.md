@@ -24,6 +24,11 @@ GET /api/transactions?address={address}&page=1
 成功响应包含 items 和 hasMore。
 items 是交易列表，hasMore 表示是否有下一页。
 
+首页请求省略 snapshotBlock，服务端返回本次查询的区块高度上限 snapshotBlock。
+后续翻页携带同一 snapshotBlock，只查询该高度及以前的交易。
+列表按区块高度降序排列，同一区块内按交易索引降序排列。
+用户刷新或更换地址时，重新获取 snapshotBlock 并回到第一页。
+
 | 字段 | 含义 |
 |---|---|
 | hash | 交易哈希 |
@@ -33,6 +38,7 @@ items 是交易列表，hasMore 表示是否有下一页。
 | direction | in、out 或 self |
 | valueWei | 交易指定的 ETH 金额，以 Wei 十进制字符串保存 |
 | status | success 或 failed |
+| feeWei | 该笔交易的总手续费，以 Wei 十进制字符串表示。数据源无法提供时返回 null，页面显示“暂不可用” |
 
 ## 展示规则
 
@@ -51,6 +57,8 @@ items 是交易列表，hasMore 表示是否有下一页。
 - [ ] 失败交易不会被展示为成功转账。
 - [ ] 数据源异常时提示查询失败，并允许重试。
 - [ ] 用同一地址核对前两页，确认顺序正确且交易哈希不重复。
+- [ ] 查询第一页后，即使该地址出现新交易，使用原 snapshotBlock
+      查询第二页时，分页边界仍无重复或遗漏。
 
 ## 待验证的技术问题
 
