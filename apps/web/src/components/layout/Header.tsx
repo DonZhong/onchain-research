@@ -36,7 +36,7 @@ export default function Header() {
 
         <div className="flex items-center gap-2 rounded-lg border border-amber-400/20 bg-amber-400/10 px-3 py-2 text-xs text-amber-300">
           <FlaskConical size={14} />
-          演示模式
+          {pathname === "/wallets" ? "链上查询" : "演示模式"}
         </div>
 
       </div>

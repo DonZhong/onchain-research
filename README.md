@@ -50,7 +50,7 @@ npm run dev
 - [x] 实现 Base RPC 基础接口
 - [x] 完成 Base RPC 联调验收
 - [x] 实现钱包余额查询 API
-- [ ] 实现钱包余额查询前端界面
+- [x] 实现钱包余额查询前端界面
 - [ ] 实现交易记录查询
 - [ ] 实现 Token 分析
 - [ ] 实现数据存储
@@ -66,3 +66,4 @@ npm run dev
 - [系统架构文档](docs/architecture.md)
 - [Base RPC 功能文档](docs/features/base-rpc.md)
 - [钱包余额查询 API](docs/features/wallet-balance-api.md)
+- [钱包余额查询界面](docs/features/wallet-balance-ui.md)
