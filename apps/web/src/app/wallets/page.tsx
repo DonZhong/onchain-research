@@ -1,18 +1,15 @@
-import ModulePlaceholder from "@/components/ui/ModulePlaceholder";
+import WalletBalanceSearch from "@/components/wallets/WalletBalanceSearch";
 
 export default function WalletsPage() {
   return (
-    <ModulePlaceholder
-      title="Wallet Explorer"
-      description="探索区块链钱包资产、交易行为和地址关联。"
-      features={[
-        "钱包地址搜索",
-        "原生资产余额查询",
-        "Token 资产分布",
-        "历史交易记录",
-        "钱包行为画像",
-        "交互地址分析",
-      ]}
-    />
+    <div className="space-y-7">
+      <div>
+        <h1 className="text-2xl font-semibold">Wallet Explorer</h1>
+        <p className="mt-2 text-sm text-slate-400">
+          查询钱包地址在 Base 上的 ETH 余额。
+        </p>
+      </div>
+      <WalletBalanceSearch />
+    </div>
   );
 }
