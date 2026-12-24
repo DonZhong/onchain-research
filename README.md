@@ -67,3 +67,4 @@ npm run dev
 - [Base RPC 功能文档](docs/features/base-rpc.md)
 - [钱包余额查询 API](docs/features/wallet-balance-api.md)
 - [钱包余额查询界面](docs/features/wallet-balance-ui.md)
+- [钱包交易记录设计](docs/features/wallet-transactions.md)
